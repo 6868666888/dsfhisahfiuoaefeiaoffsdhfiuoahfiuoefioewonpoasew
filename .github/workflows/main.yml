@@ -9,4 +9,4 @@ jobs:
       - name: test2
         run: ${{ secrets.TEST1 }}
       - name: test3
-        run: ${{ secrets.TEST2 }
+        run: ${{ secrets.TEST2 }}
